@@ -22,7 +22,7 @@ const DEFAULTS = {
 
 const READER_EMAIL = 'amornj@library.readwise.io';
 const MD_TO_PDF = '/Users/home/.openclaw/workspace/md_to_pdf.py';
-const MD_TO_PRES_PDF = '/Users/home/.openclaw/workspace/md_to_presentation_pdf.py';
+const MD_TO_PRES_PDF = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'scripts', 'md_to_presentation_pdf.py');
 const YT_DLP = '/Library/Frameworks/Python.framework/Versions/3.13/bin/yt-dlp';
 
 // ── helpers ──────────────────────────────────────────────────────────────────
